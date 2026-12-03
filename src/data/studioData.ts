@@ -46,8 +46,8 @@ export const BUSINESS_INFO = {
   playStoreUrl: 'https://play.google.com/store/apps/dev?id=8896767437969149192',
   developerId: '8896767437969149192',
   appCountLabel: '20+ Apps Shipped',
-  heroImage: '/src/assets/images/hero_android_studio_1796308244009.jpg',
-  labImage: '/src/assets/images/about_engineering_lab_1796308247273.jpg',
+  heroImage: `${import.meta.env.BASE_URL}src/assets/images/hero_android_studio_1796308244009.jpg`,
+  labImage: `${import.meta.env.BASE_URL}src/assets/images/about_engineering_lab_1796308247273.jpg`,
 };
 
 export const STUDIO_BENCHMARKS = [
@@ -139,7 +139,7 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     ],
     stack: 'Kotlin · CallScreeningService · Room DB',
     targetSdk: 'Android 14 / API 34+',
-    image: '/src/assets/images/showcase_privacy_security_1796308243564.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/showcase_privacy_security_1796308243564.jpg`,
     iconKey: 'shield',
     featured: true,
     playStoreUrl: BUSINESS_INFO.playStoreUrl,
@@ -158,7 +158,7 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     ],
     stack: 'Kotlin · Jetpack Compose · Room · MPChart',
     targetSdk: 'Android 14 / API 34+',
-    image: '/src/assets/images/showcase_productivity_finance_1796308245401.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/showcase_productivity_finance_1796308245401.jpg`,
     iconKey: 'wallet',
     featured: true,
     playStoreUrl: BUSINESS_INFO.playStoreUrl,
@@ -177,7 +177,7 @@ export const PUBLISHED_APPS: PublishedApp[] = [
     ],
     stack: 'Kotlin · MediaRecorder · AudioTrack · Canvas',
     targetSdk: 'Android 14 / API 34+',
-    image: '/src/assets/images/showcase_audio_health_1796308246461.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/showcase_audio_health_1796308246461.jpg`,
     iconKey: 'mic',
     featured: true,
     playStoreUrl: BUSINESS_INFO.playStoreUrl,
