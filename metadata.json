@@ -1,0 +1,6 @@
+{
+  "name": "Bharatsoft Labs — Android App Development Studio",
+  "description": "Independent Android engineering business by Bharatsoft Labs with 20+ published Google Play apps across utilities, privacy, productivity, audio, and personalization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
